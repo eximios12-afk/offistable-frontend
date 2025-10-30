@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom tokens */
+:root{
+  --gold: #D4AF37;
+  --gold-dark: #b8952b;
+}
+
+/* Basic body */
+body { @apply bg-black text-white antialiased; }
+a { @apply text-white hover:text-gold; }
+.container { @apply mx-auto px-6; max-width: 1440px; }
+/* Utility for section padding */
+.section { @apply py-20; }
+.section-head h2 { @apply text-3xl font-serif text-gold mb-2; }
